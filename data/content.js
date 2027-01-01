@@ -35,6 +35,7 @@ window.SITE = {
   /* ---------- 뉴스 (최신순) ---------- */
   news: [
     { date: "Dec 2026", emoji: "🎉", text: "<b>What and When to Align</b> accepted to <b>ICLR 2027</b>." },
+    { date: "Dec 2026", emoji: "📄", text: "<b>Beyond Visual Similarity</b> (unsupervised binary hashing) accepted to <b>IEEE Access</b>." },
     { date: "Sep 2026", emoji: "🎓", text: "Started the Ph.D. program in Artificial Intelligence at Sogang University." },
     { date: "Jul 2026", emoji: "📝", text: "Filed a Korean patent application on source-free domain adaptation with pseudo-label refinement." },
     { date: "Jun 2026", emoji: "🎉", text: "<b>Measure the Feature Universe</b> published at <b>CVPR 2026</b>." },
