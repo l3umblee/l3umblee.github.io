@@ -82,7 +82,7 @@
 
   function pubCard(p) {
     // 제목이 아직 없는 심사 중 논문: 한 줄로 간단히 표시
-    if (!p.title) return `<article class="pub pub-mini"><span class="venue">${p.venue}</span><span class="badge">${p.status || "Under review"}</span><span class="muted small">${p.first ? "First-author" : "Co-authored"} journal paper under review${p.venueFull ? " · " + p.venueFull : ""}</span></article>`;
+    if (!p.title) return `<article class="pub pub-mini"><span class="venue">${p.venue}</span><span class="badge">${p.status || "Under review"}</span><span class="muted small">${p.first === true ? "First-author " + (p.kind || "journal") : p.first === false ? "Co-authored " + (p.kind || "journal") : (p.kind === "conference" ? "Conference" : "Journal")} paper under review${p.venueFull ? " · " + p.venueFull : ""}</span></article>`;
     const links = Object.entries(p.links || {})
       .filter(([, u]) => u)
       .map(([k, u]) => `<a href="${u}" target="_blank" rel="noopener">${LINK_LABEL[k] || k}</a>`).join("");

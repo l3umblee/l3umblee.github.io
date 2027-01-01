@@ -98,6 +98,12 @@ window.SITE = {
     /* 심사 중 논문: 제목이 정해지면 title/authors 를 채우세요 */
     {
       title: "", authors: "",
+      venue: "CVPR 2027", venueFull: "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      year: 2027, type: "preprint", kind: "conference", status: "Under review", thumb: "",
+      links: {},
+    },
+    {
+      title: "", authors: "",
       venue: "Neurocomputing", venueFull: "",
       year: 2026, type: "preprint", status: "Under review", first: false, thumb: "",
       links: {},
