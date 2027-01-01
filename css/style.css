@@ -125,8 +125,14 @@ svg { width: 18px; height: 18px; flex-shrink: 0; }
 .pub-group-title { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); font-weight: 700; margin: 26px 0 10px; }
 .pub { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 18px; margin-bottom: 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); transition: border-color .2s, transform .2s; }
 .pub:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); transform: translateY(-2px); }
-.pub.has-thumb { grid-template-columns: 200px 1fr; }
-.pub-thumb { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-2); }
+.pub.has-thumb { grid-template-columns: 300px 1fr; align-items: center; }
+.pub-thumb-btn { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.pub-thumb { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; padding: 6px; border-radius: 10px; border: 1px solid var(--border); background: #fff; transition: transform .25s; }
+.pub-thumb-btn:hover .pub-thumb { transform: scale(1.02); }
+.pub-mini { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; grid-template-columns: none; padding: 14px 18px; }
+.lightbox { position: fixed; inset: 0; z-index: 90; display: none; place-items: center; padding: 4vw; background: rgba(5,7,12,.88); cursor: zoom-out; }
+.lightbox.open { display: grid; animation: fadeUp .25s; }
+.lightbox img { max-width: 100%; max-height: 90vh; border-radius: 10px; background: #fff; padding: 10px; }
 .pub-side { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .venue { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 6px; background: var(--chip); color: var(--accent); line-height: 1.4; max-width: 100%; }
 .badge { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; color: var(--accent-2); border: 1px solid color-mix(in srgb, var(--accent-2) 40%, transparent); }

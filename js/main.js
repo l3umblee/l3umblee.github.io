@@ -81,16 +81,18 @@
   const markMe = (a) => (P.highlightName ? a.replace(new RegExp(esc(P.highlightName) + "([*†]*)", "g"), '<span class="me">$&</span>') : a);
 
   function pubCard(p) {
+    // 제목이 아직 없는 심사 중 논문: 한 줄로 간단히 표시
+    if (!p.title) return `<article class="pub pub-mini"><span class="venue">${p.venue}</span><span class="badge">${p.status || "Under review"}</span><span class="muted small">Journal paper under review${p.venueFull ? " · " + p.venueFull : ""}</span></article>`;
     const links = Object.entries(p.links || {})
       .filter(([, u]) => u)
       .map(([k, u]) => `<a href="${u}" target="_blank" rel="noopener">${LINK_LABEL[k] || k}</a>`).join("");
     const side = p.thumb
-      ? `<img class="pub-thumb" src="${p.thumb}" alt="" loading="lazy">`
+      ? `<button class="pub-thumb-btn" data-full="${p.thumb}" aria-label="Enlarge figure"><img class="pub-thumb" src="${p.thumb}" alt="Method overview of ${p.title.replace(/"/g, "")}" loading="lazy"></button>`
       : `<div class="pub-side"><span class="venue">${p.venue}</span>${p.status ? `<span class="badge">${p.status}</span>` : ""}</div>`;
     const topBadges = p.thumb ? `<div class="pub-side" style="flex-direction:row;margin-bottom:8px"><span class="venue">${p.venue}</span>${p.status ? `<span class="badge">${p.status}</span>` : ""}</div>` : "";
     return `<article class="pub${p.thumb ? " has-thumb" : ""}">${side}<div>${topBadges}
       <h3 class="pub-title">${p.title}</h3>
-      <p class="pub-authors">${markMe(p.authors)}</p>
+      ${p.authors ? `<p class="pub-authors">${markMe(p.authors)}</p>` : ""}
       ${p.venueFull ? `<p class="pub-venue-full">${p.venueFull}</p>` : ""}
       ${links ? `<div class="pub-links">${links}</div>` : ""}
     </div></article>`;
@@ -116,12 +118,24 @@
       const g = list.filter((p) => p.type === t).sort((a, b) => b.year - a.year);
       return g.length ? `<div class="pub-group-title">${label}</div>` + g.map(pubCard).join("") : "";
     }).join("");
+    $("pub-list").querySelectorAll(".pub-thumb-btn").forEach((b) => (b.onclick = () => openLightbox(b.dataset.full)));
   }
+
+  // 그림 클릭 시 크게 보기
+  const lb = document.createElement("div");
+  lb.className = "lightbox";
+  lb.innerHTML = "<img alt=''>";
+  lb.onclick = () => lb.classList.remove("open");
+  document.addEventListener("keydown", (e) => e.key === "Escape" && lb.classList.remove("open"));
+  document.body.appendChild(lb);
+  function openLightbox(src) { lb.querySelector("img").src = src; lb.classList.add("open"); }
 
   if (!pubs.length) $("publications").remove();
   else {
     const nFirst = pubs.filter((p) => p.first).length;
-    $("pub-summary").innerHTML = `${pubs.length} papers · ${nFirst} as first author. &nbsp;* Equal contribution &nbsp;† Corresponding author`;
+    const nReview = pubs.filter((p) => /review/i.test(p.status)).length;
+    const nPub = pubs.length - nReview;
+    $("pub-summary").innerHTML = `${nPub} papers published · ${nFirst} as first author${nReview ? ` · ${nReview} under review` : ""}. &nbsp;* Equal contribution &nbsp;† Corresponding author`;
     renderPubs();
   }
 

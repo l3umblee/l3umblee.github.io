@@ -56,43 +56,57 @@ window.SITE = {
       title: "What and When to Align: Hierarchy-Decoupled Representation Alignment for Pixel-Space Diffusion",
       authors: "Yun Seo Park, Jae Yun Lee, Hyun Gyu Koo, Ji Min Yang, Sung In Cho†",
       venue: "ICLR 2027", venueFull: "International Conference on Learning Representations",
-      year: 2027, type: "conference", status: "", first: false, thumb: "",
+      year: 2027, type: "conference", status: "", first: false, thumb: "assets/papers/hydra.jpg",
       links: {},
     },
     {
       title: "Measure the Feature Universe: Topology-based Pseudo Labeling and Gravity Consistency for Source-Free Domain Adaptation",
       authors: "Jae Yun Lee*, Hyeok Nam*, Sung In Cho†",
       venue: "CVPR 2026", venueFull: "IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 3617–3626",
-      year: 2026, type: "conference", status: "", first: true, thumb: "",
+      year: 2026, type: "conference", status: "", first: true, thumb: "assets/papers/mfu.jpg",
       links: { paper: "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Measure_The_Feature_Universe_Topology-based_Pseudo_Labeling_and_Gravity_Consistency_CVPR_2026_paper.html" },
     },
     {
       title: "DUET: Dual-Perspective Pseudo Labeling and Uncertainty-aware Exploration & Exploitation Training for Source-Free Domain Adaptation",
       authors: "Jae Yun Lee, JaeHyeon Park, Gyoomin Lee, Bogyeong Kim, Min Hee Cha, Hyeok Nam, Joo Hyeon Jeon, Hyunse Lee, Sung In Cho†",
       venue: "NeurIPS 2025", venueFull: "Advances in Neural Information Processing Systems, San Diego, USA",
-      year: 2025, type: "conference", status: "", first: true, thumb: "",
+      year: 2025, type: "conference", status: "", first: true, thumb: "assets/papers/duet.jpg",
       links: { code: "https://github.com/l3umblee/duet-sfda" },
     },
     {
       title: "Dynamic Pseudo Labeling via Gradient Cutting for High-Low Entropy Exploration",
       authors: "Jae Hyeon Park, Joo Hyeon Jeon, Jae Yun Lee, Sangyeon Ahn, Min Hee Cha, Min Geol Kim, Hyeok Nam, Sung In Cho†",
       venue: "CVPR 2025", venueFull: "IEEE/CVF Conference on Computer Vision and Pattern Recognition, Nashville, USA",
-      year: 2025, type: "conference", status: "", first: false, thumb: "",
+      year: 2025, type: "conference", status: "", first: false, thumb: "assets/papers/dpl.jpg",
       links: { paper: "https://openaccess.thecvf.com/content/CVPR2025/html/Park_Dynamic_Pseudo_Labeling_via_Gradient_Cutting_for_High-Low_Entropy_Exploration_CVPR_2025_paper.html" },
     },
     {
       title: "Beyond Visual Similarity: Language-Grounded Multi-Concept Neighborhoods for Unsupervised Binary Hashing",
       authors: "Gyoomin Lee†, Jae Yun Lee, Min Geol Kim, Jae Hyun Park, Hyeongseob Jo, Yong Seok Oh, Sangyeon Ahn, Jun Young Kim, Sung In Cho",
       venue: "IEEE Access", venueFull: "IEEE Access, vol. 14, 2026",
-      year: 2026, type: "journal", status: "", first: false, thumb: "",
+      year: 2026, type: "journal", status: "", first: false, thumb: "assets/papers/vlbh.jpg",
       links: {},
     },
     {
       title: "Context-Aware Sim-to-Real Unsupervised Domain Adaptation for Lane Detection via Disentangled Feature Alignment",
       authors: "Yeon Jeong Chae, Ji Sun Byun, Yun Hak Lee, Jae Yun Lee, Sang Hoon Han, Joo Hyeon Jeon, Sung In Cho†",
       venue: "IEEE T-ASE", venueFull: "IEEE Transactions on Automation Science and Engineering, vol. 22, 2025",
-      year: 2025, type: "journal", status: "", first: false, thumb: "",
+      year: 2025, type: "journal", status: "", first: false, thumb: "assets/papers/tase.jpg",
       links: { paper: "https://doi.org/10.1109/TASE.2025.3560458" },
+    },
+
+    /* 심사 중 논문: 제목이 정해지면 title/authors 를 채우세요 */
+    {
+      title: "", authors: "",
+      venue: "Neurocomputing", venueFull: "",
+      year: 2026, type: "preprint", status: "Under review", first: false, thumb: "",
+      links: {},
+    },
+    {
+      title: "", authors: "",
+      venue: "IJCV", venueFull: "International Journal of Computer Vision",
+      year: 2026, type: "preprint", status: "Under review", first: false, thumb: "",
+      links: {},
     },
   ],
 
@@ -108,6 +122,7 @@ window.SITE = {
 
   /* ---------- 프로젝트 ---------- */
   projects: [
+    { period: "2026 – Present", title: "Multimodal Storyverse Creation Platform based on Multi-AI-Agent Collaboration", org: "Korea Creative Content Agency (KOCCA)", role: "Character, scene and appearance consistency metrics for text-to-video generation (Re-ID, CLIP, ArcFace)" },
     { period: "Sep 2025 – Sep 2026", title: "Multi-Camera Object Detection and Tracking (Phase 1–2)", org: "Skyautonet", role: "8-camera parallel detection on NVIDIA Orin (TensorRT), camera–LiDAR auto-calibration, cross-view 3D fusion" },
     { period: "Apr 2021 – Dec 2024", title: "Autonomous Driving Technology Development and Innovation Project", org: "Korean National Police Agency (Korea Road Traffic Authority)", role: "Object, lane and road-marking detection and tracking in dashcam footage for accident analysis" },
   ],
