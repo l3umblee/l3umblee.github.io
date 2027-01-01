@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CV - Jae Yun Lee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@600;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 15mm 16mm 14mm 16mm; }
+  :root { --navy: #0b3a6e; --link: #1d4f91; --muted: #555; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0; color: #111;
+    font-family: "Source Serif 4", "Noto Serif KR", Georgia, serif;
+    font-size: 10pt; line-height: 1.32;
+  }
+  a { color: var(--link); text-decoration: none; }
+  .page { max-width: 176mm; margin: 0 auto; }
+
+  /* ---------- header ---------- */
+  header h1 {
+    font-size: 21pt; font-weight: 700; margin: 0 0 5px;
+    padding-bottom: 6px; border-bottom: 1.6px solid #111; letter-spacing: -0.2px;
+  }
+  header h1 .ko { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 17pt; }
+  .head-grid { display: flex; justify-content: space-between; gap: 16px; margin-top: 8px; }
+  .head-left b { font-weight: 700; }
+  .contact { display: grid; grid-template-columns: auto auto; column-gap: 12px; align-content: start; }
+  .contact span:nth-child(odd) { color: #222; }
+  .mono { font-family: Consolas, "Courier New", monospace; font-size: 9.4pt; }
+  .updated { color: var(--muted); font-size: 9pt; margin-top: 6px; }
+
+  /* ---------- sections ---------- */
+  section { margin-top: 11px; }
+  h2 {
+    font-family: "Source Sans 3", Arial, sans-serif; font-weight: 700;
+    color: var(--navy); font-size: 11.6pt; margin: 0 0 7px;
+    padding-bottom: 2px; border-bottom: 1.1px solid var(--navy);
+    break-after: avoid;
+  }
+  .entry { margin-bottom: 5px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 14px; }
+  .row > :last-child { text-align: right; white-space: nowrap; }
+  .it { font-style: italic; }
+  .sub { color: #222; }
+  p { margin: 0 0 6px; text-align: justify; }
+  .note { font-size: 9.4pt; color: var(--muted); margin-bottom: 5px; }
+
+  /* publications */
+  ol.pubs { margin: 0; padding-left: 20px; }
+  ol.pubs li { margin-bottom: 6px; padding-left: 2px; break-inside: avoid; }
+  .me { font-weight: 700; }
+  .venue-tag {
+    font-family: "Source Sans 3", Arial, sans-serif; font-weight: 700; font-size: 8.6pt;
+    color: var(--navy); border: 1px solid var(--navy); border-radius: 2px;
+    padding: 0 3px; margin-right: 4px; white-space: nowrap;
+  }
+  .group { break-inside: avoid; }
+  .awards .entry { margin-bottom: 2px; }
+  h3 { break-after: avoid; font-size: 10.4pt; font-weight: 700; margin: 8px 0 4px; }
+
+  /* tables */
+  table.kv { border-collapse: collapse; width: 100%; }
+  table.kv td { vertical-align: top; padding: 1px 0; }
+  table.kv td:first-child { font-weight: 700; width: 30%; padding-right: 10px; }
+  ul.tight { margin: 2px 0 0; padding-left: 16px; }
+  ul.tight li { margin-bottom: 1px; }
+
+  @media screen {
+    body { background: #e9e9e9; }
+    .page { background: #fff; padding: 17mm; margin: 20px auto; max-width: 210mm; box-shadow: 0 1px 6px rgba(0,0,0,.2); }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Jae Yun Lee <span class="ko">(이재윤)</span></h1>
+  <div class="head-grid">
+    <div class="head-left">
+      <b>Ph.D. Student in Artificial Intelligence</b><br>
+      Department of Artificial Intelligence, Sogang University<br>
+      Seoul, South Korea<br>
+      Advisor: Prof. Sung In Cho
+    </div>
+    <div class="contact">
+      <span>Email:</span><a href="mailto:jerry@sogang.ac.kr">jerry@sogang.ac.kr</a>
+      <span>Homepage:</span><a class="mono" href="https://l3umblee.github.io">l3umblee.github.io</a>
+      <span>GitHub:</span><a class="mono" href="https://github.com/l3umblee">github.com/l3umblee</a>
+      <span>ORCID:</span><a class="mono" href="https://orcid.org/0009-0002-2066-5950">0009-0002-2066-5950</a>
+    </div>
+  </div>
+  <div class="updated">Last updated: January 2027</div>
+</header>
+
+<section>
+  <h2>Research Interests</h2>
+  <p>My research focuses on <b>learning with unlabeled data</b>: making deep models adapt and improve when labels
+  are scarce or the source data is unavailable. I work on source-free domain adaptation, semi-supervised learning,
+  and reliable pseudo labeling, with first-author papers at CVPR and NeurIPS.</p>
+  <p>I also work on <b>autonomous driving perception</b> through industry-sponsored projects, including multi-camera
+  3D object detection and tracking on embedded platforms and sim-to-real lane detection. I am currently interested in
+  extending this line of work to <b>efficient vision-language and large language models</b>.</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><b>Ph.D. in Artificial Intelligence</b><span>Sep 2026 – Present</span></div>
+    <div class="row"><span>Sogang University, Department of Artificial Intelligence</span><span class="it">Seoul, South Korea</span></div>
+    <div>Advisor: Prof. Sung In Cho</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>M.S. in Artificial Intelligence</b><span>Sep 2025 – Aug 2026</span></div>
+    <div class="row"><span>Sogang University, Department of Artificial Intelligence</span><span class="it">Seoul, South Korea</span></div>
+    <div>Transferred from Dongguk University</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>M.S. in Multimedia Engineering</b><span>Sep 2024 – Aug 2025</span></div>
+    <div class="row"><span>Dongguk University</span><span class="it">Seoul, South Korea</span></div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>B.S. in Multimedia Engineering</b><span>Mar 2019 – Aug 2024</span></div>
+    <div class="row"><span>Dongguk University</span><span class="it">Seoul, South Korea</span></div>
+    <div>Graduated with highest honors (early graduation)</div>
+  </div>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  <div class="note"><b>Bold</b>: myself, *: co-first authors, †: corresponding author.</div>
+
+  <h3>Conference Papers</h3>
+  <ol class="pubs">
+    <li><span class="venue-tag">ICLR 2027</span>Yun Seo Park, <span class="me">Jae Yun Lee</span>, Hyun Gyu Koo, Ji Min Yang, Sung In Cho†.
+      “What and When to Align: Hierarchy-Decoupled Representation Alignment for Pixel-Space Diffusion,”
+      in the <i>International Conference on Learning Representations (ICLR)</i>, 2027.</li>
+    <li><span class="venue-tag">CVPR 2026</span><span class="me">Jae Yun Lee*</span>, Hyeok Nam*, Sung In Cho†.
+      “<a href="https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Measure_The_Feature_Universe_Topology-based_Pseudo_Labeling_and_Gravity_Consistency_CVPR_2026_paper.html">Measure the Feature Universe: Topology-based Pseudo Labeling and Gravity Consistency for Source-Free Domain Adaptation</a>,”
+      in the <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</i>, pp. 3617–3626, 2026.</li>
+    <li><span class="venue-tag">NeurIPS 2025</span><span class="me">Jae Yun Lee</span>, JaeHyeon Park, Gyoomin Lee, Bogyeong Kim, Min Hee Cha, Hyeok Nam, Joo Hyeon Jeon, Hyunse Lee, Sung In Cho†.
+      “DUET: Dual-Perspective Pseudo Labeling and Uncertainty-aware Exploration &amp; Exploitation Training for Source-Free Domain Adaptation,”
+      in <i>Advances in Neural Information Processing Systems (NeurIPS)</i>, San Diego, USA, 2025.
+      [<a href="https://github.com/l3umblee/duet-sfda">code</a>]</li>
+    <li><span class="venue-tag">CVPR 2025</span>Jae Hyeon Park, Joo Hyeon Jeon, <span class="me">Jae Yun Lee</span>, Sangyeon Ahn, Min Hee Cha, Min Geol Kim, Hyeok Nam, Sung In Cho†.
+      “<a href="https://openaccess.thecvf.com/content/CVPR2025/html/Park_Dynamic_Pseudo_Labeling_via_Gradient_Cutting_for_High-Low_Entropy_Exploration_CVPR_2025_paper.html">Dynamic Pseudo Labeling via Gradient Cutting for High-Low Entropy Exploration</a>,”
+      in the <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</i>, Nashville, USA, 2025.</li>
+  </ol>
+
+  <div>
+  <h3>Journal Articles</h3>
+  <ol class="pubs">
+    <li><span class="venue-tag">IEEE Access</span>Gyoomin Lee†, <span class="me">Jae Yun Lee</span>, Min Geol Kim, Jae Hyun Park, Hyeongseob Jo, Yong Seok Oh, Sangyeon Ahn, Jun Young Kim, Sung In Cho.
+      “Beyond Visual Similarity: Language-Grounded Multi-Concept Neighborhoods for Unsupervised Binary Hashing,”
+      <i>IEEE Access</i>, vol. 14, 2026.</li>
+    <li><span class="venue-tag">IEEE T-ASE</span>Yeon Jeong Chae, Ji Sun Byun, Yun Hak Lee, <span class="me">Jae Yun Lee</span>, Sang Hoon Han, Joo Hyeon Jeon, Sung In Cho†.
+      “<a href="https://doi.org/10.1109/TASE.2025.3560458">Context-Aware Sim-to-Real Unsupervised Domain Adaptation for Lane Detection via Disentangled Feature Alignment</a>,”
+      <i>IEEE Transactions on Automation Science and Engineering</i>, vol. 22, 2025.</li>
+  </ol>
+  </div>
+
+  <h3>Under Review</h3>
+  <ul class="tight">
+    <li>One first-author manuscript under review at <i>International Journal of Computer Vision (IJCV)</i>.</li>
+    <li>One co-authored manuscript under review at <i>Neurocomputing</i>.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Patents</h2>
+  <div class="entry">
+    <div class="row"><b>Source-free domain adaptation learning apparatus using pseudo-label refinement, and method thereof</b><span>2026</span></div>
+    <div>Sung In Cho, <span class="me">Jae Yun Lee</span>. KR Patent Application 10-2026-0121285 (filed).</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Dynamic pseudo labeling method and semi-supervised learning system using the same</b><span>2025</span></div>
+    <div>Sung In Cho, Jae Hyeon Park, <span class="me">Jae Yun Lee</span>. KR Patent Application 10-2025-0155363 (filed).</div>
+  </div>
+</section>
+
+<section>
+  <h2>Research Projects</h2>
+  <div class="entry">
+    <div class="row"><b>Multimodal Storyverse Creation Platform based on Multi-AI-Agent Collaboration</b><span>2026 – Present</span></div>
+    <div class="it">Korea Creative Content Agency (KOCCA)</div>
+    <div>Character, scene and appearance consistency metrics for text-to-video generation (Re-ID, CLIP, ArcFace).</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Multi-Camera Object Detection and Tracking (Phase 1–2)</b><span>Sep 2025 – Sep 2026</span></div>
+    <div class="it">Skyautonet (industry-sponsored)</div>
+    <div>8-camera parallel detection on NVIDIA Orin with TensorRT, camera–LiDAR auto-calibration, and cross-view 3D fusion for 3D object tracking.</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Autonomous Driving Technology Development and Innovation Project</b><span>Apr 2021 – Dec 2024</span></div>
+    <div class="it">Korean National Police Agency (Korea Road Traffic Authority)</div>
+    <div>Object, lane and road-marking detection and tracking in dashcam footage for traffic-accident analysis (YOLO, DeepSORT).</div>
+  </div>
+</section>
+
+<section>
+  <h2>Teaching Experience</h2>
+  <div class="entry">
+    <div class="row"><b>Teaching Assistant, Introduction to Deep Learning</b><span>2026</span></div>
+    <div class="it">Sogang University</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Teaching Assistant, LG Display AI Project Challenge</b><span>2025, 2026</span></div>
+    <div class="it">LG Display (industry training program)</div>
+    <div>Hands-on sessions implementing state-of-the-art deep learning models for computer vision (PyTorch, TensorFlow).</div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Teaching Assistant, DSP / Image Processing 1 &amp; 2</b><span>2024, 2025</span></div>
+    <div class="it">LX Semicon (industry training program)</div>
+    <div>Fundamental and advanced image processing (OpenCV, PyTorch).</div>
+  </div>
+</section>
+
+<section>
+  <h2>Honors and Awards</h2>
+  <div class="awards">
+  <div class="entry">
+    <div class="row"><span><b>Outstanding Paper Award</b>, <i>Sogang University Graduate Paper Contest</i></span><span>2026</span></div>
+  </div>
+  <div class="entry">
+    <div class="row"><span><b>President’s Special Award (Grand Prize)</b>, <i>Dongguk University Summer ICP &amp; Capstone Design</i></span><span>2024</span></div>
+  </div>
+  <div class="entry">
+    <div class="row"><span><b>Highest Honors Graduate (Early Graduation)</b>, <i>Dongguk University</i></span><span>2024</span></div>
+  </div>
+  <div class="entry">
+    <div class="row"><span><b>Dongguk Talent Development Scholarship</b> (Top-rank ×2, Excellence ×2)</span><span>2019 – 2024</span></div>
+  </div>
+</div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <table class="kv">
+    <tr><td>Programming / DL</td><td>Python, PyTorch, CLIP / vision-language models, YOLO, DeepSORT</td></tr>
+    <tr><td>Deployment</td><td>NVIDIA Jetson Orin, TensorRT, multi-camera / LiDAR pipelines</td></tr>
+    <tr><td>Languages</td><td>Korean (native), English (OPIc Intermediate High)</td></tr>
+  </table>
+</section>
+
+</div>
+</body>
+</html>

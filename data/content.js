@@ -24,7 +24,7 @@ window.SITE = {
 
   /* ---------- 링크 (없으면 "" 로 두면 버튼이 숨겨짐) ---------- */
   links: {
-    cv: "",                                  // CV PDF를 assets/cv/CV.pdf 에 넣고 "assets/cv/CV.pdf" 로 바꾸세요
+    cv: "assets/cv/CV_JaeYunLee.pdf",        // cv/cv.html 을 수정한 뒤 PDF로 다시 뽑아 이 경로에 덮어쓰세요
     email: "jerry@sogang.ac.kr",
     scholar: "",                             // Google Scholar 주소가 있으면 입력
     github: "https://github.com/l3umblee",
@@ -125,6 +125,15 @@ window.SITE = {
     { period: "2026 – Present", title: "Multimodal Storyverse Creation Platform based on Multi-AI-Agent Collaboration", org: "Korea Creative Content Agency (KOCCA)", role: "Character, scene and appearance consistency metrics for text-to-video generation (Re-ID, CLIP, ArcFace)" },
     { period: "Sep 2025 – Sep 2026", title: "Multi-Camera Object Detection and Tracking (Phase 1–2)", org: "Skyautonet", role: "8-camera parallel detection on NVIDIA Orin (TensorRT), camera–LiDAR auto-calibration, cross-view 3D fusion" },
     { period: "Apr 2021 – Dec 2024", title: "Autonomous Driving Technology Development and Innovation Project", org: "Korean National Police Agency (Korea Road Traffic Authority)", role: "Object, lane and road-marking detection and tracking in dashcam footage for accident analysis" },
+  ],
+
+  /* ---------- 조교 (최신순) ---------- */
+  teaching: [
+    { period: "2026", title: "Introduction to Deep Learning", org: "Teaching Assistant · Sogang University", desc: "" },
+    { period: "2026", title: "LG Display AI Project Challenge", org: "Teaching Assistant · LG Display", desc: "" },
+    { period: "2025", title: "LG Display AI Project Challenge", org: "Teaching Assistant · LG Display", desc: "Hands-on sessions implementing state-of-the-art deep learning models for computer vision (PyTorch, TensorFlow)" },
+    { period: "2025", title: "LX Semicon DSP / Image Processing 2", org: "Teaching Assistant · LX Semicon", desc: "Fundamental and advanced image processing (OpenCV, PyTorch)" },
+    { period: "2024", title: "LX Semicon DSP / Image Processing 1", org: "Teaching Assistant · LX Semicon", desc: "Fundamental and advanced image processing (OpenCV, PyTorch)" },
   ],
 
   /* ---------- 특허 ---------- */

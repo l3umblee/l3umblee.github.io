@@ -146,6 +146,7 @@
     ["Education", S.education, tl],
     ["Experience", S.experience, tl],
     ["Projects", S.projects, tl],
+    ["Teaching", S.teaching, tl],
     ["Patents", S.patents, simple],
     ["Awards & Honors", S.awards, simple],
     ["Academic Service", S.service, simple],
