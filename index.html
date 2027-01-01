@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homepage</title>
+  <meta name="description" content="Personal academic homepage" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // 저장된 테마를 먼저 적용해 깜빡임 방지
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <!-- 첫 방문 인트로 -->
+  <div id="intro" class="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <span class="intro-kicker">WELCOME</span>
+      <h1 class="intro-name" id="intro-name"></h1>
+      <div class="intro-bar"><span></span></div>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav-logo" id="nav-logo"></a>
+    <nav class="nav-links">
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme"></button>
+  </header>
+
+  <main id="top">
+    <section class="hero container reveal">
+      <div class="hero-text">
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-title" id="hero-title"></p>
+        <div class="hero-bio" id="hero-bio"></div>
+        <div class="chips" id="hero-interests"></div>
+        <div class="hero-actions" id="hero-actions"></div>
+      </div>
+      <div class="hero-photo" id="hero-photo"></div>
+    </section>
+
+    <section id="news" class="container section reveal">
+      <h2 class="section-title">News</h2>
+      <ul class="news" id="news-list"></ul>
+      <button class="text-btn" id="news-more" hidden></button>
+    </section>
+
+    <section id="publications" class="container section reveal">
+      <h2 class="section-title">Publications</h2>
+      <p class="muted small" id="pub-summary"></p>
+      <div class="filters" id="pub-filters"></div>
+      <div id="pub-list"></div>
+    </section>
+
+    <section id="background" class="container section reveal">
+      <h2 class="section-title">Background</h2>
+      <div class="bg-grid" id="bg-grid"></div>
+    </section>
+
+    <section id="contact" class="container section reveal">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact" id="contact-box"></div>
+    </section>
+  </main>
+
+  <footer class="footer container" id="footer"></footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
