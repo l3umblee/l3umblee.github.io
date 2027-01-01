@@ -34,6 +34,7 @@ window.SITE = {
 
   /* ---------- 뉴스 (최신순) ---------- */
   news: [
+    { date: "Dec 2026", emoji: "🎉", text: "<b>What and When to Align</b> accepted to <b>ICLR 2027</b>." },
     { date: "Sep 2026", emoji: "🎓", text: "Started the Ph.D. program in Artificial Intelligence at Sogang University." },
     { date: "Jul 2026", emoji: "📝", text: "Filed a Korean patent application on source-free domain adaptation with pseudo-label refinement." },
     { date: "Jun 2026", emoji: "🎉", text: "<b>Measure the Feature Universe</b> published at <b>CVPR 2026</b>." },
@@ -50,6 +51,13 @@ window.SITE = {
    * 공동1저자는 이름 뒤 *, 교신저자는 †
    */
   publications: [
+    {
+      title: "What and When to Align: Hierarchy-Decoupled Representation Alignment for Pixel-Space Diffusion",
+      authors: "Yun Seo Park, Jae Yun Lee, Hyun Gyu Koo, Ji Min Yang, Sung In Cho†",
+      venue: "ICLR 2027", venueFull: "International Conference on Learning Representations",
+      year: 2027, type: "conference", status: "", first: false, thumb: "",
+      links: {},
+    },
     {
       title: "Measure the Feature Universe: Topology-based Pseudo Labeling and Gravity Consistency for Source-Free Domain Adaptation",
       authors: "Jae Yun Lee*, Hyeok Nam*, Sung In Cho†",
