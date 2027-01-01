@@ -82,7 +82,7 @@
 
   function pubCard(p) {
     // 제목이 아직 없는 심사 중 논문: 한 줄로 간단히 표시
-    if (!p.title) return `<article class="pub pub-mini"><span class="venue">${p.venue}</span><span class="badge">${p.status || "Under review"}</span><span class="muted small">Journal paper under review${p.venueFull ? " · " + p.venueFull : ""}</span></article>`;
+    if (!p.title) return `<article class="pub pub-mini"><span class="venue">${p.venue}</span><span class="badge">${p.status || "Under review"}</span><span class="muted small">${p.first ? "First-author" : "Co-authored"} journal paper under review${p.venueFull ? " · " + p.venueFull : ""}</span></article>`;
     const links = Object.entries(p.links || {})
       .filter(([, u]) => u)
       .map(([k, u]) => `<a href="${u}" target="_blank" rel="noopener">${LINK_LABEL[k] || k}</a>`).join("");
@@ -132,7 +132,7 @@
 
   if (!pubs.length) $("publications").remove();
   else {
-    const nFirst = pubs.filter((p) => p.first).length;
+    const nFirst = pubs.filter((p) => p.first && !/review/i.test(p.status)).length;
     const nReview = pubs.filter((p) => /review/i.test(p.status)).length;
     const nPub = pubs.length - nReview;
     $("pub-summary").innerHTML = `${nPub} papers published · ${nFirst} as first author${nReview ? ` · ${nReview} under review` : ""}. &nbsp;* Equal contribution &nbsp;† Corresponding author`;

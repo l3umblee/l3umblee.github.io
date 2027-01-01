@@ -105,7 +105,7 @@ window.SITE = {
     {
       title: "", authors: "",
       venue: "IJCV", venueFull: "International Journal of Computer Vision",
-      year: 2026, type: "preprint", status: "Under review", first: false, thumb: "",
+      year: 2026, type: "preprint", status: "Under review", first: true, thumb: "",
       links: {},
     },
   ],
