@@ -13,7 +13,7 @@ window.SITE = {
     title: "Ph.D. student in Artificial Intelligence",
     affiliation: { text: "Department of Artificial Intelligence, Sogang University", url: "https://www.sogang.ac.kr/" },
     location: "Seoul, South Korea",
-    photo: "",                        // 사진을 assets/img/profile.jpg 에 넣고 "assets/img/profile.jpg" 로 바꾸세요
+    photo: "assets/img/profile.jpg",
     bio: [
       "I am a Ph.D. student in Artificial Intelligence at Sogang University, advised by Prof. Sung In Cho. My research focuses on <b>learning with unlabeled data</b>: source-free domain adaptation, semi-supervised learning, and reliable pseudo labeling, with first-author papers at <b>CVPR</b> and <b>NeurIPS</b>.",
       "I also work on <b>autonomous driving perception</b>, including multi-camera 3D object detection and tracking on embedded platforms and sim-to-real lane detection, through industry-sponsored projects. I am currently interested in extending this work to efficient VLM / LLM models.",
