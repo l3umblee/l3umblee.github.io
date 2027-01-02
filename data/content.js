@@ -156,7 +156,9 @@ window.SITE = {
     { year: "2019–24", title: "Dongguk Talent Development Scholarship (Top-rank ×2, Excellence ×2)", org: "Dongguk University" },
   ],
 
-  service: [],
+  service: [
+    { year: "2026 –", title: "Journal Reviewer", org: "International Journal of Computer Vision (IJCV)" },
+  ],
 
   lastUpdated: "Jan 2027",
 };
