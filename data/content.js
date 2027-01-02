@@ -99,7 +99,7 @@ window.SITE = {
     {
       title: "", authors: "",
       venue: "CVPR 2027", venueFull: "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-      year: 2027, type: "preprint", kind: "conference", status: "Under review", thumb: "",
+      year: 2027, type: "preprint", kind: "conference", status: "Under review", first: true, thumb: "",
       links: {},
     },
     {
